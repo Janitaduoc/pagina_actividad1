@@ -2,9 +2,73 @@
 <html lang="es">
 <head>
     <meta charset="UTF-8">
-    <title>Nombre de mi página web</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Luna de Papel - Ilustración Infantil</title>
 </head>
 <body>
-    <h1>Nombre de mi página web</h1>
+
+    <header id="cabecera-principal">
+        <div class="contenedor-logo">
+            <h1>Luna de Papel</h1>
+            <span>Ilustradora de cuentos mágicos</span>
+        </div>
+        
+        <nav class="menu-navegacion">
+            <ul>
+                <li><a href="#inicio">Inicio</a></li>
+                <li><a href="#portafolio">Mis Dibujos</a></li>
+                <li><a href="#contacto">Contacto</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    
+    <main id="contenido-central">
+        
+        
+        <section id="inicio" class="seccion-bienvenida">
+            <div class="caja-texto-bienvenida">
+                <h2>Dando vida a historias extraordinarias</h2>
+                <p>¡Hola! Soy ilustradora especializada en <strong>literatura infantil</strong>. Me encanta crear mundos de acuarela donde <em>todo es posible</em>.</p>
+                <button type="button" class="btn-accion">¡Trabajemos juntos!</button>
+            </div>
+        </section>
+
+      
+        <section id="portafolio" class="seccion-galeria">
+            <h2>Portafolio</h2>
+            
+            <div class="contenedor-ilustraciones">
+               
+                <figure class="tarjeta-dibujo">
+                    <img src="bosque-magico.jpg" alt="Un osito caminando por un bosque brillante">
+                    <figcaption>El Osito Valiente - Acuarela y lápiz</figcaption>
+                </figure>
+
+                
+                <figure class="tarjeta-dibujo">
+                    <img src="nina-estrellas.jpg" alt="Niña atrapando estrellas en un frasco">
+                    <figcaption>La Cazadora de Estrellas - Arte Digital</figcaption>
+                </figure>
+            </div>
+        </section>
+
+    </main>
+
+    <aside id="novedades-lateral">
+        <div class="caja-novedad-destacada">
+            <h3>Novedades</h3>
+            <p>¡Mi nuevo libro ilustrado <strong>"El dragón que no podía volar"</strong> ya está en preventa!</p>
+            <a href="#comprar">Ver detalles del libro</a>
+        </div>
+    </aside>
+
+
+    <footer id="pie-pagina">
+        <div class="caja-legal">
+            <small>&copy; 2026 Luna de Papel Ilustraciones. Todos los dibujos están protegidos.</small>
+        </div>
+    </footer>
+
 </body>
 </html>
